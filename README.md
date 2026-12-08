@@ -77,6 +77,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2812-find-the-safest-path-in-a-grid](https://github.com/rishabhhgit/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3254-find-the-power-of-k-size-subarrays-i](https://github.com/rishabhhgit/LeetCode/tree/master/3254-find-the-power-of-k-size-subarrays-i) |
 | [3266-final-array-state-after-k-multiplication-operations-ii](https://github.com/rishabhhgit/LeetCode/tree/master/3266-final-array-state-after-k-multiplication-operations-ii) |
+| [3394-check-if-grid-can-be-cut-into-sections](https://github.com/rishabhhgit/LeetCode/tree/master/3394-check-if-grid-can-be-cut-into-sections) |
 | [3664-two-letter-card-game](https://github.com/rishabhhgit/LeetCode/tree/master/3664-two-letter-card-game) |
 ## Math
 |  |
@@ -135,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2448-minimum-cost-to-make-array-equal](https://github.com/rishabhhgit/LeetCode/tree/master/2448-minimum-cost-to-make-array-equal) |
 | [2542-maximum-subsequence-score](https://github.com/rishabhhgit/LeetCode/tree/master/2542-maximum-subsequence-score) |
 | [2616-minimize-the-maximum-difference-of-pairs](https://github.com/rishabhhgit/LeetCode/tree/master/2616-minimize-the-maximum-difference-of-pairs) |
+| [3394-check-if-grid-can-be-cut-into-sections](https://github.com/rishabhhgit/LeetCode/tree/master/3394-check-if-grid-can-be-cut-into-sections) |
 | [3536-maximum-product-of-two-digits](https://github.com/rishabhhgit/LeetCode/tree/master/3536-maximum-product-of-two-digits) |
 ## Hash Table
 |  |
